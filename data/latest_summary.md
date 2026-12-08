@@ -1,6 +1,6 @@
 # Cranberry Lake Lodging Market Dashboard
 
-**Last Data Refresh**: `2026-12-07`
+**Last Data Refresh**: `2026-12-08`
 
 ## 1. Market Occupancy Pacing
 
